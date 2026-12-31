@@ -1,0 +1,18 @@
+# Build outputs
+bin/
+obj/
+*.pdb
+
+# Local scan outputs
+reports/
+quarantine/
+
+# User-specific blocklist changes (keep template if desired)
+# blocklist.txt
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+.vs/

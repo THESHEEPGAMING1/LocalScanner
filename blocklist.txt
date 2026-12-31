@@ -1,0 +1,2 @@
+﻿# LocalScanner SHA-256 blocklist (one hash per line, # = comment)
+# Add hashes of files you want flagged and quarantined.
